@@ -38,7 +38,6 @@ teauton/src/main/resources/application.yml
 
 # env
 .env
-docker-compose.yml
 
 # OS files
 .DS_Store
