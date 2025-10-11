@@ -7,7 +7,7 @@ on:
     branches: [ "main", "dev" ]
 
 jobs:
-  build:
+  build-up:
     runs-on: ubuntu-latest
 
     steps:
@@ -17,5 +17,12 @@ jobs:
       - name: Set up Docker
         uses: docker/setup-buildx-action@v2
 
-      - name: Build images
-        run: docker-compose build
+      - name: Build and start containers
+        run: docker compose up --build -d
+
+      - name: Show running containers
+        run: docker ps -a
+
+      - name: Stop containers
+        if: always()
+        run: docker compose down -v
