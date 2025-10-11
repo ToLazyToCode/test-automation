@@ -1,0 +1,52 @@
+# Build output
+/build/
+/out/
+/bin/
+/dist/
+/nbbuild/
+/nbdist/
+/target/
+
+# Gradle
+.gradle/
+/nb-gradle/
+/!gradle/wrapper/gradle-wrapper.jar
+
+# Spring Boot config
+teauton/src/main/resources/application.yml
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / STS
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Exclude nested build/bin/out inside src (keep them if generated)
+!**/src/main/**/build/
+!**/src/test/**/build/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# Documentation
+HELP.md
